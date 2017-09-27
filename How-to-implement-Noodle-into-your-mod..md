@@ -2,15 +2,15 @@ Its quite easy to impliment Noodle into your own custom dimension. All you have 
 
 Please follow this structure to make the new event class.
 `
-import net.minecraft.block.Block;
-import net.minecraft.init.Blocks;
-import net.minecraft.world.World;
-import net.minecraft.world.chunk.ChunkPrimer;
-import net.minecraft.world.gen.IChunkGenerator;
-import net.minecraftforge.event.terraingen.ChunkGeneratorEvent;
+    import net.minecraft.block.Block;
+    import net.minecraft.init.Blocks;
+    import net.minecraft.world.World;
+    import net.minecraft.world.chunk.ChunkPrimer;
+    import net.minecraft.world.gen.IChunkGenerator;
+    import net.minecraftforge.event.terraingen.ChunkGeneratorEvent;
 
-public class NoodleEvent extends ChunkGeneratorEvent 
-{
+    public class NoodleEvent extends ChunkGeneratorEvent 
+    {
 	/**The position of the chunk*/
 	private final int chunkX, chunkZ;
 	
@@ -78,5 +78,5 @@ public class NoodleEvent extends ChunkGeneratorEvent
 	public World getWorld() {
 		return world;
 	}
-}
+    }
 `
